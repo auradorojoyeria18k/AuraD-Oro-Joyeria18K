@@ -1,0 +1,154 @@
+* { /* Selector universal: aplica a todos los elementos */
+    margin: 0; /* Elimina márgenes por defecto */
+    padding: 0; /* Elimina rellenos por defecto */
+    box-sizing: border-box; /* Incluye padding y borde en el tamaño total */
+    font-family: 'Poppins', sans-serif; /* Fuente base del sitio */
+}
+
+body { /* Estilos generales del cuerpo */
+    min-height: 100vh; /* Altura mínima igual a la pantalla */
+    background: radial-gradient(circle at top, #1c1c1c, #000 70%); /* Fondo oscuro con degradado */
+    display: flex; /* Activa Flexbox */
+    justify-content: center; /* Centra horizontalmente el contenido */
+    align-items: center; /* Centra verticalmente el contenido */
+    color: #fff; /* Texto en color blanco */
+}
+
+.contenedor { /* Contenedor principal */
+    width: 100%; /* Usa todo el ancho disponible */
+    max-width: 420px; /* Ancho máximo tipo móvil */
+    text-align: center; /* Centra el texto */
+    padding: 20px; /* Espacio interno */
+    animation: fadeUp 1.2s ease forwards; /* Animación de entrada */
+}
+
+@keyframes fadeUp { /* Animación de aparición */
+    from { /* Estado inicial */
+        opacity: 0; /* Invisible */
+        transform: translateY(20px); /* Desplazado hacia abajo */
+    }
+    to { /* Estado final */
+        opacity: 1; /* Totalmente visible */
+        transform: translateY(0); /* Posición original */
+    }
+}
+
+.logo img { /* Imagen del logo */
+    border-radius: 8px; /* Bordes redondeados */
+    width: 140px; /* Tamaño del logo */
+    margin-bottom: 20px; /* Espacio inferior */
+    filter: drop-shadow(0 4px 10px rgba(212,175,55,.4)); /* Sombra dorada elegante */
+}
+
+h1 { /* Título principal */
+    font-size: 24px; /* Tamaño del texto */
+    font-weight: 600; /* Grosor del texto */
+    margin-bottom: 6px; /* Espacio inferior */
+}
+
+.subtitulo { /* Subtítulo o slogan */
+    font-size: 13px; /* Texto más pequeño */
+    opacity: 0.75; /* Transparencia leve */
+    margin-bottom: 28px; /* Espacio inferior */
+}
+
+.links::before { /* Separador decorativo */
+    content: ""; /* Elemento vacío */
+    display: block; /* Se comporta como bloque */
+    height: 1px; /* Altura del separador */
+    margin-bottom: 20px; /* Espacio inferior */
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgba(212,175,55,.5),
+        transparent
+    ); /* Línea dorada degradada */
+}
+
+.links a { /* Estilos de los botones/enlaces */
+    display: block; /* Ocupa toda la fila */
+    background: linear-gradient(145deg, #e6c157, #b8962e); /* Degradado dorado */
+    color: #000; /* Texto negro */
+    text-decoration: none; /* Quita subrayado */
+    padding: 15px; /* Tamaño del botón */
+    margin-bottom: 14px; /* Espacio entre botones */
+    border-radius: 30px; /* Bordes redondeados */
+    font-weight: bold; /* Texto en negrita */
+    letter-spacing: .3px; /* Espaciado leve entre letras */
+    transition: transform .2s ease, box-shadow .2s ease; /* Transición suave */
+    opacity: 0; /* Inicialmente invisible */
+    animation: fadeIn .5s ease forwards; /* Animación de aparición */
+}
+
+.links a:nth-child(2) { animation-delay: .1s; } /* Retraso botón 1 */
+.links a:nth-child(3) { animation-delay: .2s; } /* Retraso botón 2 */
+.links a:nth-child(4) { animation-delay: .3s; } /* Retraso botón 3 */
+.links a:nth-child(5) { animation-delay: .4s; } /* Retraso botón 4 */
+.links a:nth-child(6) { animation-delay: .5s; } /* Retraso botón 5 */
+
+@keyframes fadeIn { /* Animación de botones */
+    from { /* Inicio */
+        opacity: 0; /* Invisible */
+        transform: translateY(10px); /* Desplazado hacia abajo */
+    }
+    to { /* Final */
+        opacity: 1; /* Visible */
+        transform: translateY(0); /* Posición normal */
+    }
+}
+
+.links a.principal { /* Botón principal (CTA) */
+    background: linear-gradient(145deg, #ffd77a, #c9a43b); /* Dorado más claro */
+    box-shadow: 0 10px 25px rgba(212,175,55,.55); /* Sombra destacada */
+}
+
+.links a:hover { /* Efecto hover */
+    transform: translateY(-2px) scale(1.02); /* Se eleva ligeramente */
+    box-shadow: 0 8px 20px rgba(212,175,55,.45); /* Sombra elegante */
+}
+
+.social { /* Contenedor de redes */
+    margin-top: 25px; /* Espacio superior */
+}
+
+.social a { /* Iconos de redes */
+    text-decoration: none; /* Quita subrayado */
+    color: #fff; /* Color blanco */
+    font-size: 22px; /* Tamaño del icono */
+    margin: 0 10px; /* Separación horizontal */
+    transition: color .2s; /* Cambio suave de color */
+}
+
+.social a:hover { /* Hover de iconos */
+    color: #d4af37; /* Color dorado */
+}
+
+.footer { /* Texto del pie de página */
+    font-size: 11px; /* Texto pequeño */
+    opacity: .5; /* Menor protagonismo */
+    margin-top: 20px; /* Espacio superior */
+}
+
+.whatsapp-float { /* Botón flotante de WhatsApp */
+    position: fixed; /* Fijo en pantalla */
+    bottom: 20px; /* Distancia desde abajo */
+    right: 20px; /* Distancia desde la derecha */
+    background: #25D366; /* Verde oficial de WhatsApp */
+    color: #fff; /* Icono blanco */
+    width: 55px; /* Ancho del botón */
+    height: 55px; /* Alto del botón */
+    border-radius: 50%; /* Forma circular */
+    display: flex; /* Flexbox */
+    align-items: center; /* Centrado vertical */
+    justify-content: center; /* Centrado horizontal */
+    font-size: 26px; /* Tamaño del icono */
+    box-shadow: inset 0 0 0 2px rgba(212,175,55,.35); /* Borde dorado */
+    z-index: 1000; /* Siempre encima */
+    text-decoration: none; /* Sin subrayado */
+}
+
+.whatsapp-float:hover { /* Hover del botón flotante */
+    transform: scale(1.08); /* Aumenta ligeramente */
+    box-shadow: 0 10px 25px rgba(37,211,102,.6); /* Sombra verde */
+}
+
